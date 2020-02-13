@@ -3,7 +3,7 @@
 ## Objective
 This project is to create automated scripts for testing the validation products
 
-##Steps Description
+## Steps Description
 # 1. Automation System
      * Sends parameters to execute a validation test.
        Receives the flow status during execution validation test(Trace-back logs)  
