@@ -5,7 +5,7 @@ This project is to create automated scripts for testing the validation products
 
 ## Steps Description
 # 1. Automation System
-     - Sends parameters to execute a validation test.
+     *Sends parameters to execute a validation test.
        Receives the flow status during execution validation test(Trace-back logs)  
 # 2. Data Processing
      * Receives parameters from Automation System and translate them into a customized test flow.
